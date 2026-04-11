@@ -73,3 +73,26 @@ const r=8;
  for(let i=1;i<=10;i++){
      console.log(k+"x"+i+"="+(k*i))
  }
+
+//print large number
+
+ function numb(num1,num2){
+    if(num1>num2){
+        console.log(num1)
+    }
+    else{
+        console.log(num2)
+    }
+ }
+ numb(8,15) 
+
+ //factorial using function
+
+ function facto(t){
+    let m=1
+    for(let i=1;i<=t;i++){
+        m*=i
+    }
+    return m
+ } 
+console.log(facto(8));
